@@ -160,3 +160,12 @@ Inverts the mouse control for looking in the game
 }
 ```
 `time` The time in seconds until it's changed back
+
+
+## Ignite
+Ignites the player
+```json
+{
+	"type": "ignite"
+}
+```
