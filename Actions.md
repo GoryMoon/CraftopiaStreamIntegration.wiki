@@ -172,3 +172,33 @@ Ignites the player
 	"type": "ignite"
 }
 ```
+
+
+## Drop Bombs
+Dropb bombs around the player
+```json
+{
+	"type": "drop_bomb",
+	"amount": "1",
+	"radius": 10,
+	"damage": "10",
+	"damage_structure": 0,
+	"speed": 4,
+	"height": 10,
+	"drop_delay": 0
+}
+```
+
+`amount` The amount of bombs to drop
+
+`radius` The radius around the player that bombs can spawn in
+
+`damage` The amount of damage to deal, remember the defense of the player blocks some of this
+
+`damage_structure` The amount of damage to deal to structures
+
+`speed` The speed the bombs should drop with
+
+`height` The height above the player to spawn the barrels
+
+`drop_delay` An optional delay between each bomb drop in seconds
