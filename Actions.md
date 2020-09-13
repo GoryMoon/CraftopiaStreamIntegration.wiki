@@ -126,6 +126,8 @@ Gives an item to the player, if it doesn't fit in the inventory it's dropped.
 
 `despawn_time` The time in seconds until the mod is despawned or killed
 
+`add_player_level` If true the current player level is added to the provided level
+
 
 ## Change Mouse Sensitivity
 Changes the player's mouse sensitivity for the specified time to the specifid amount
