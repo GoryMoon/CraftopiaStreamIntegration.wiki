@@ -109,10 +109,11 @@ Gives an item to the player, if it doesn't fit in the inventory it's dropped.
 {
 	"type": "spawn_mob",
 	"id": "Chicken",
-	"level": 0,
+	"level": "0",
 	"amount": "1",
 	"radius": 10,
-	"despawn_time": 0
+	"despawn_time": 0,
+	"add_player_level": false
 }
 ```
 `id` The id of the mob to spawn, a list of available items can be found [here](https://github.com/GoryMoon/CraftopiaStreamIntegration/wiki/Mob-ids)
