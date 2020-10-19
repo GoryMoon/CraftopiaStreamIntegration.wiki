@@ -1,1 +1,1 @@
-WIP
+All items can be found at [https://craftopia.gorymoon.se](https://craftopia.gorymoon.se)
