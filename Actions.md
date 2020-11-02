@@ -44,6 +44,16 @@ Refills the player's hunger with the amount specified, negative value removes hu
 ```
 
 
+## Repair tool
+Repair the currently equipped main tool
+```json
+{
+	"type": "repair_tool",
+	"amount": "100"
+}
+```
+
+
 ## Inventory Bomb
 Drops all the items in front of the player
 ```json
